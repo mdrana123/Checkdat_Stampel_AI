@@ -1,0 +1,17 @@
+CMD:
+C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\.venv\Scripts\python.exe C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\7_Step_automated_Email.py
+
+RETURN CODE:
+0
+
+STDOUT:
+âœ… Saved. Folder: \\mdalamgirhossain.rana@utb.ecutbildning.se\Drafts
+Rows included (with image): 1
+Rows missing image: 0
+Compressed images stored in: C:\Users\alamr\AppData\Local\Temp\stamp_mail_compressed
+Compression: MAX_WIDTH=1200px, JPEG_QUALITY=70
+âœ… Draft created (ONE mail). Check Outlook Drafts / Utkast.
+
+
+STDERR:
+

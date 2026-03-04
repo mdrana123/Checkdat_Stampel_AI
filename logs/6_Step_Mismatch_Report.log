@@ -1,0 +1,12 @@
+CMD:
+C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\.venv\Scripts\python.exe C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\6_Step_Mismatch_Report.py
+
+RETURN CODE:
+0
+
+STDOUT:
+âœ… mismatch_Report.xlsx created with column titles + values
+
+
+STDERR:
+

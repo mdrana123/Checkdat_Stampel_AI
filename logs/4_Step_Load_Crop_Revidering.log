@@ -1,0 +1,47 @@
+CMD:
+C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\.venv\Scripts\python.exe C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_Step_Load_Crop_Revidering.py
+
+RETURN CODE:
+0
+
+STDOUT:
+Found 34 images
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-101-0500-0_0-0010_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-101-0500-0_0-0050_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-101-0500-0_0-0080_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-101-0500-0_0-0084_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-101-0500-0_0-0090_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-101-0500-0_0-0091_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-101-0500-0_0-0092_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-101-0500-0_0-0100_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0035_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0036_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0037_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0038_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0039_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0040_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0041_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0051_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0052_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0053_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0054_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0055_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0056_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0057_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0058_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0059_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0060_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0061_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0062_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0063_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0064_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0065_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0066_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0067_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0068_p001_crop.png
+Saved: C:\Users\alamr\OneDrive\Desktop\Checkdat_main\Checkdat_Stampel_AI\4_revidering_output_images\BBP05-17-360-0500-0_0-0071_p001_crop.png
+Done.
+
+
+STDERR:
+

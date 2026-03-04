@@ -1,0 +1,135 @@
+CMD:
+C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\.venv\Scripts\python.exe C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_Step_load_Crop.py
+
+RETURN CODE:
+0
+
+STDOUT:
+Found 60 PDFs
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000C9401.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000C9402.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000C9403.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000C9404.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000C9405.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000C9411.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000C9412.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000C9811.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000C9812.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6001.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6002.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6003.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6004.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6005.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6401.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6402.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6403.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6404.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000E6405.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0201.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0202.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0203.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0204.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0205.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0206.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0901.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0902.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0903.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0904.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0905.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0906.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0907.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0908.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0909.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0910.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0911.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0912.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0913.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0914.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0915.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0916.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0917.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0918.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G0919.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G1501.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000G1502.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T0301.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T0401.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T0402.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T0501.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T0502.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T0503.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T0504.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T0505.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T0901.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T4101.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T4102.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T4103.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T4104.pdf
+Converting: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\1_NyaRitningar\000T4105.pdf
+Done.
+Found 60 images
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000C9401_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000C9402_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000C9403_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000C9404_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000C9405_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000C9411_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000C9412_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000C9811_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000C9812_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6001_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6002_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6003_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6004_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6005_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6401_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6402_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6403_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6404_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000E6405_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0201_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0202_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0203_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0204_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0205_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0206_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0901_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0902_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0903_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0904_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0905_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0906_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0907_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0908_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0909_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0910_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0911_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0912_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0913_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0914_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0915_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0916_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0917_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0918_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G0919_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G1501_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000G1502_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T0301_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T0401_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T0402_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T0501_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T0502_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T0503_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T0504_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T0505_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T0901_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T4101_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T4102_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T4103_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T4104_p001_crop_01.png
+Saved: C:\Users\alamr\OneDrive\Desktop\checkdat_2\Checkdat_Stampel_AI\3_cropsImages_flat\000T4105_p001_crop_01.png
+Done.
+
+
+STDERR:
+
